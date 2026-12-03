@@ -1,0 +1,8 @@
+{
+  "name": "Portable Coder",
+  "version": "0.4.2",
+  "baseline": "Verified working USB v0.4",
+  "targetRuntime": "Windows x64; PowerShell; local llama.cpp GGUF",
+  "defaultPort": 18974,
+  "offlineInference": true
+}
